@@ -14,7 +14,7 @@ public class Main {
 
        
         try {
-            Empleado empInvalido = new EmpleadoTiempoCompleto("Empleado Prueba", -100);
+            new EmpleadoTiempoCompleto("Empleado Prueba", -100);
         } catch (IllegalArgumentException e) {
             System.out.println("Error al crear empleado: " + e.getMessage());
         }
